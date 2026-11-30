@@ -1,0 +1,42 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project artifacts
+experiments/runs/
+*.parquet
+*.png
+!docs/**/*.png
+
+# Temp scripts
+_make.py
+
+# Test data
+test.csv
+test_100.csv
+
+# Test data
+test.csv
+test_100.csv
+test_1000.csv
